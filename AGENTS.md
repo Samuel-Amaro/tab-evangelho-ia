@@ -1,0 +1,20 @@
+# tab-evangelho-ia
+
+Implementação do tabevangelho usando agentes de IA.
+
+## Comandos
+
+```sh
+npm run dev      # servidor de desenvolvimento
+npm run check    # checagem de tipos (svelte-check)
+npm run build    # build de produção
+npm run preview  # pré-visualiza o build
+```
+
+## Convenções
+
+- Não existe `svelte.config.js`: a configuração do SvelteKit fica em `vite.config.ts`, dentro de `sveltekit({...})`.
+- Use o alias `#lib` (definido em `imports` no `package.json`) em vez de `$lib`.
+- Modo runes forçado no projeto: use `$props()`, `$state()`, `$derived()` e tipos de `./$types` (ex.: `LayoutProps`).
+- Mantenha o código mínimo e siga as convenções atuais do SvelteKit.
+- Textos, commits e documentação em português.
