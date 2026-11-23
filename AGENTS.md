@@ -7,6 +7,8 @@ Implementação do tabevangelho usando agentes de IA.
 ```sh
 npm run dev      # servidor de desenvolvimento
 npm run check    # checagem de tipos (svelte-check)
+npm run lint     # checa formatação (Prettier) e lint (ESLint)
+npm run format   # formata o código com Prettier
 npm run build    # build de produção
 npm run preview  # pré-visualiza o build
 ```
