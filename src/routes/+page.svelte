@@ -7,11 +7,11 @@
 </script>
 
 <svelte:head>
-	<title>Em construção | tabevangelho</title>
+	<title>Quebrada de propósito | tabevangelho</title>
 </svelte:head>
 
 <main>
-	<h1>Em construção</h1>
+	<h1>Quebrada de propósito</h1>
 	<p>
 		Estamos neste momento construindo o tabevangelho, um lugar para quem é cristão e gosta de
 		consumir e precisa de conteúdo com valores concretos.
