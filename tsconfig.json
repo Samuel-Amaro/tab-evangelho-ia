@@ -9,6 +9,7 @@
 		"vite.config.ts",
 		"eslint.config.js",
 		"prettier.config.js",
-		"lint-staged.config.js"
+		"lint-staged.config.js",
+		"tests"
 	]
 }
