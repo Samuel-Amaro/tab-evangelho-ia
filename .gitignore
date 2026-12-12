@@ -18,6 +18,8 @@ Thumbs.db
 .env.*
 !.env.example
 !.env.test
+# Só tem credenciais do banco local, e o CI precisa dele.
+!.env.development
 
 # Vite
 vite.config.js.timestamp-*
