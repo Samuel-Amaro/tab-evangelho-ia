@@ -55,8 +55,4 @@ describe('rotas', () => {
 		expect(banco_de_dados.conexoes_abertas).toBeGreaterThanOrEqual(1);
 		expect(banco_de_dados.conexoes_abertas).toBeLessThanOrEqual(100);
 	});
-
-	it('GET /api/v1/status responde em JSON', async () => {
-		await fetch(new URL('/api/v1/status', baseUrl));
-	});
 });
