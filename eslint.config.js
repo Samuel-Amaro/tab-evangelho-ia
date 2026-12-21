@@ -1,6 +1,7 @@
 import prettier from 'eslint-config-prettier';
 import path from 'node:path';
 import js from '@eslint/js';
+import vitest from '@vitest/eslint-plugin';
 import svelte from 'eslint-plugin-svelte';
 import { defineConfig, includeIgnoreFile } from 'eslint/config';
 import globals from 'globals';
@@ -35,6 +36,10 @@ export default defineConfig(
 				parser: ts.parser
 			}
 		}
+	},
+	{
+		files: ['tests/**'],
+		extends: [vitest.configs.recommended]
 	},
 	{
 		// Override or add rule settings here, such as:

@@ -1,0 +1,17 @@
+services:
+  db:
+    image: postgres:19.0
+    env_file: .env.development
+    ports:
+      - '127.0.0.1:5432:5432'
+    volumes:
+      # A partir do Postgres 18, o volume é montado aqui, e não em /var/lib/postgresql/data.
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      # Com -h, só responde depois que a inicialização do banco termina de verdade.
+      test: ['CMD', 'pg_isready', '-h', '127.0.0.1']
+      interval: 2s
+      retries: 30
+
+volumes:
+  db-data:
