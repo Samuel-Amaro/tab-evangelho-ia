@@ -22,3 +22,9 @@ npm run preview  # pré-visualiza o build
 - Mantenha o código mínimo e siga as convenções atuais do SvelteKit.
 - Toda rota precisa de um teste E2E em `tests/`, que acessa o servidor e o banco de verdade, sem mocks.
 - Textos, commits e documentação em português.
+
+## Fluxo de trabalho
+
+- Siga o GitHub Flow: nunca faça commit direto na `main`; toda mudança entra por uma branch e um PR.
+- Crie a branch sempre a partir da `main` atualizada (`git switch main && git pull` antes de `git switch -c <branch>`).
+- Depois do merge, apague a branch local e a remota.
