@@ -16,5 +16,9 @@ export default defineConfig({
 			// See https://svelte.dev/docs/kit/adapters for more information about adapters.
 			adapter: adapter()
 		})
-	]
+	],
+	test: {
+		// Falha o teste que terminar sem executar nenhum expect.
+		expect: { requireAssertions: true }
+	}
 });
